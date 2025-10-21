@@ -1,0 +1,17 @@
+# Image Classification Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+
+# Image processing
+Pillow>=10.0.0
+requests>=2.31.0
+
+# Data handling
+numpy<2.0.0
+
+# Optional: for specific models
+timm>=0.9.0
